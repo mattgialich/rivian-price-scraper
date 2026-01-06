@@ -5,10 +5,13 @@ A comprehensive web scraper to find the cheapest Rivian vehicles across multiple
 ## Features
 
 - 🚗 Searches across 4 major platforms simultaneously
-- 💰 Automatically finds and ranks the cheapest 20 vehicles
+- 💰 Automatically finds and ranks the cheapest vehicles (default: 20)
 - 📊 Exports detailed data to CSV format
 - 🎯 Includes VIN, mileage, price, location, and more
 - 🔄 Demo mode for testing without live scraping
+- ⚡ Parallel scraping for faster results
+- 🤖 Optional Selenium support for JavaScript-heavy sites
+- 🔍 Automatic deduplication and sorting by lowest price
 
 ## Supported Platforms
 
@@ -63,6 +66,30 @@ python main.py --demo
 ```
 
 This will use realistic sample data to demonstrate the output format without making actual web requests.
+
+### Advanced Options
+
+**Find a specific number of vehicles:**
+```bash
+python main.py --demo --top 10  # Find cheapest 10 vehicles
+python main.py --top 50          # Find cheapest 50 vehicles (live scraping)
+```
+
+**Use Selenium for better JavaScript support:**
+```bash
+python main.py --selenium
+```
+Note: Requires Chrome/Chromium browser to be installed.
+
+**Scrape sequentially instead of in parallel:**
+```bash
+python main.py --sequential
+```
+
+**View all options:**
+```bash
+python main.py --help
+```
 
 ## Output
 
