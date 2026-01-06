@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+*.csv
+*.log
+.env
+.DS_Store
+chromedriver
+geckodriver
